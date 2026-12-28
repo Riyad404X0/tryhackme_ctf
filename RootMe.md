@@ -11,17 +11,18 @@ and we need to answer
 
 
 Scan the machine, how many ports are open?
-
+2
 
 What version of Apache is running?
-
+2.4.41
 
 What service is running on port 22?
-
+SSH
 
 Find directories on the web server using the GoBuster tool.
 
 
 What is the hidden directory?
+
 
  
