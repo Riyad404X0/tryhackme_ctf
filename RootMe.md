@@ -19,6 +19,10 @@ What version of Apache is running?
 What service is running on port 22?
 SSH
 
+will use nmap to get this 3 answer
+<img width="1385" height="388" alt="scann" src="https://github.com/user-attachments/assets/6249ce59-bc48-4740-8392-972338a1b74f" />
+
+
 Find directories on the web server using the GoBuster tool.
 
 
