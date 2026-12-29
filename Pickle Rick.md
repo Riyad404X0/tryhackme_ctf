@@ -27,6 +27,9 @@ and when we go to robots.txt we get password
 
 <img width="1599" height="816" alt="login" src="https://github.com/user-attachments/assets/d9355361-456e-4bec-8770-23d1e882d477" />
 and login.php we get login page and we have password and username
+<img width="1600" height="823" alt="encode" src="https://github.com/user-attachments/assets/5c0e9d65-2504-4922-b299-652ab64240bb" />
+and when we take look at source page we get encode by base64 and when we decode we get rabbit hole so we get troll 
+
 
 # linux command 
 <img width="1596" height="730" alt="ls" src="https://github.com/user-attachments/assets/f2c0f8e2-0777-4cef-a1ae-b595b5061369" />
