@@ -55,6 +55,14 @@ and inside rick secnd ingredient
 <img width="1599" height="732" alt="2solve" src="https://github.com/user-attachments/assets/95226538-b348-4588-b77e-0f38f0a48b08" />
 we get secnd ingredient
 
+<img width="1599" height="730" alt="root" src="https://github.com/user-attachments/assets/69227eeb-1103-4c0b-a2a8-8386c24f5eb6" />
+and inside root we 3rd file 
+<img width="1599" height="773" alt="3solve" src="https://github.com/user-attachments/assets/302d4968-81ba-4029-b279-52cc894b9dfa" />
+and we get 3 ingredient all of them 
+
+Done!
+
+
 
 
 
