@@ -29,4 +29,5 @@ and when we go to robots.txt we get password
 and login.php we get login page and we have password and username
 
 # linux command 
+afte we login will see input text and when we do ls command will answer back with files ,so that means is linux command
 
