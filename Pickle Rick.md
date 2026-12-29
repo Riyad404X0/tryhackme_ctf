@@ -29,5 +29,7 @@ and when we go to robots.txt we get password
 and login.php we get login page and we have password and username
 
 # linux command 
+<img width="1596" height="730" alt="ls" src="https://github.com/user-attachments/assets/f2c0f8e2-0777-4cef-a1ae-b595b5061369" />
+
 afte we login will see input text and when we do ls command will answer back with files ,so that means is linux command
 
