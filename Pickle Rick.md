@@ -26,6 +26,6 @@ and when we go to robots.txt we get password
 
 
 <img width="1599" height="816" alt="login" src="https://github.com/user-attachments/assets/d9355361-456e-4bec-8770-23d1e882d477" />
-and login.php we get login page 
+and login.php we get login page and we have password and username
 
 
