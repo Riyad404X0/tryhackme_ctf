@@ -41,5 +41,10 @@ when we try to read file by cat command we get this
 
 command disabled and that means one something filter is block us 
 
+<img width="1599" height="728" alt="1solve" src="https://github.com/user-attachments/assets/a248c744-f5fc-4a2a-ae12-c28a092d69d6" />
+so to ignore filter will do ca\t 
+we get first ingredient to help rick 
+
+
 
 
