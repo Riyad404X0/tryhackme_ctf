@@ -15,3 +15,4 @@ let's take look at source code for page and we get username
 <img width="1599" height="830" alt="port scan" src="https://github.com/user-attachments/assets/307b3157-cd2a-4632-a754-a2033e953a25" />
 when we do port scan by nmap tool we get 22 SSH and 80 HTTP port open
 
+# fuff 
