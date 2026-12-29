@@ -20,4 +20,8 @@ and will use fuff for FUZZ endpoint
 <img width="1599" height="834" alt="endpoint" src="https://github.com/user-attachments/assets/36e09898-3537-4790-a8f3-1dc4aeca0b0c" />
 we have robots.txt and portal.php this is important endpoints 
 
+# following endpoint
+<img width="1599" height="822" alt="rtxt" src="https://github.com/user-attachments/assets/1c163339-8663-4e58-8310-ed7f23bb51e1" />
+and when we go to robots.txt we get password 
+
 
