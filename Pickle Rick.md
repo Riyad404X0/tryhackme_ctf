@@ -33,3 +33,10 @@ and login.php we get login page and we have password and username
 
 afte we login will see input text and when we do ls command will answer back with files ,so that means is linux command
 
+<img width="1599" height="730" alt="no cat" src="https://github.com/user-attachments/assets/24dbbdc6-19cc-49e3-b354-b1a1d7f7328a" />
+when we try to read file by cat command we get this 
+<img width="1599" height="730" alt="no cat" src="https://github.com/user-attachments/assets/ae645d56-4aa1-49e8-8789-3761a0f78ab8" />
+command disabled and that means one something filter is block us 
+
+
+
