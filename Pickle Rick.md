@@ -45,6 +45,10 @@ command disabled and that means one something filter is block us
 so to ignore filter will do ca\t 
 we get first ingredient to help rick 
 
+<img width="1599" height="728" alt="ls" src="https://github.com/user-attachments/assets/c7d629f2-5dec-4bfb-a20a-2272ec136d59" />
+ls / to show us all directory and we need to access home/ and root/
+
+
 
 
 
