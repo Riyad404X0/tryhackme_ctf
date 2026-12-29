@@ -18,10 +18,14 @@ when we do port scan by nmap tool we get 22 SSH and 80 HTTP port open
 # fuff 
 and will use fuff for FUZZ endpoint  
 <img width="1599" height="834" alt="endpoint" src="https://github.com/user-attachments/assets/36e09898-3537-4790-a8f3-1dc4aeca0b0c" />
-we have robots.txt and portal.php this is important endpoints 
+we have robots.txt and portal.php or login.php this is important endpoints 
 
 # following endpoint
 <img width="1599" height="822" alt="rtxt" src="https://github.com/user-attachments/assets/1c163339-8663-4e58-8310-ed7f23bb51e1" />
 and when we go to robots.txt we get password 
+
+
+<img width="1599" height="816" alt="login" src="https://github.com/user-attachments/assets/d9355361-456e-4bec-8770-23d1e882d477" />
+and login.php we get login page 
 
 
