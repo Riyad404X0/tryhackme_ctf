@@ -4,9 +4,9 @@
 # Challenge Name : Pickle Rick
 
 # Reconnaissance
-
-<img width="1599" height="781" alt="over veiw" src="https://github.com/user-attachments/assets/6a31d292-39c2-44a5-a123-d0ead8480648" />
 we have this web site over her rick and morty themes
+<img width="1599" height="781" alt="over veiw" src="https://github.com/user-attachments/assets/6a31d292-39c2-44a5-a123-d0ead8480648" />
+
 
 let's take look at source code for page and we get username 
 <img width="1599" height="779" alt="getusename" src="https://github.com/user-attachments/assets/d0438f51-2d1b-4448-84a1-dd49947da2ca" />
