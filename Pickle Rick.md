@@ -16,3 +16,8 @@ let's take look at source code for page and we get username
 when we do port scan by nmap tool we get 22 SSH and 80 HTTP port open
 
 # fuff 
+and will use fuff for FUZZ endpoint  
+<img width="1599" height="834" alt="endpoint" src="https://github.com/user-attachments/assets/36e09898-3537-4790-a8f3-1dc4aeca0b0c" />
+we have robots.txt and portal.php this is important endpoints 
+
+
