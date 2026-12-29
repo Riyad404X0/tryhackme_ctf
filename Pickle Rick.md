@@ -47,6 +47,16 @@ we get first ingredient to help rick
 
 <img width="1599" height="728" alt="ls" src="https://github.com/user-attachments/assets/c7d629f2-5dec-4bfb-a20a-2272ec136d59" />
 ls / to show us all directory and we need to access home/ and root/
+let go to home first 
+<img width="1599" height="740" alt="ls home" src="https://github.com/user-attachments/assets/9a702c1d-4937-4a23-82e9-a837ce2e613f" />
+we get rick file 
+<img width="1599" height="732" alt="ls home rick" src="https://github.com/user-attachments/assets/5ce94adc-46e9-4a0e-9acd-ff27c58d2c1b" />
+and inside rick secnd ingredient 
+<img width="1599" height="732" alt="2solve" src="https://github.com/user-attachments/assets/95226538-b348-4588-b77e-0f38f0a48b08" />
+we get secnd ingredient
+
+
+
 
 
 
