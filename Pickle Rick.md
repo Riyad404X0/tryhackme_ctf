@@ -52,3 +52,4 @@ ls / to show us all directory and we need to access home/ and root/
 
 
 
+
